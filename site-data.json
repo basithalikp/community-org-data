@@ -6,6 +6,7 @@
     "year": 2026,
     "logoUrl": "https://ik.imagekit.io/acmnssce/acm/acmLogoWhite.png",
     "parentLogoUrl": "https://ik.imagekit.io/acmnssce/acm/nssLogoWhite.svg",
+    "parentOrgUrl": "nssce.ac.in",
     "parentOrgName": "NSS College of Engineering",
     "webAdminEmail": "24b789@nssce.ac.in",
     "joinUrl": "https://services.acm.org/public/qj/proflevel/proflevel_control.cfm?level=3&country=India&form_type=Student&promo=LEVEL&pay=DD",
@@ -101,7 +102,7 @@
     {
       "id": "innovation-auction",
       "title": "Gamble and Larp",
-      "date": "8th October 2026",
+      "date": "Coming soon....",
       "description": "ACM NSSCE's first non technical event!",
       "image": "https://ik.imagekit.io/acmnssce/acm/events/InnovationAuction/InnovationAuctionPoster.jpg",
       "registerUrl": "https://tally.so/r/5By8bZ",
@@ -513,5 +514,22 @@
       }
     }
   ],
-  "contactPersons": []
+  "contactPersons": [
+    {
+      "id": "bensen-biju",
+      "name": "Bensen Biju",
+      "role": "Chairman",
+      "contactType": "whatsapp",
+      "contactValue": "+91 85474 21918",
+      "label": "Contact Chairman"
+    },
+    {
+      "id": "afrin-asif",
+      "name": "Afrin Asif",
+      "role": "Membership chair",
+      "contactType": "whatsapp",
+      "contactValue": "+91 94958 60051",
+      "label": "Contact Membership chair"
+    }
+  ]
 }
