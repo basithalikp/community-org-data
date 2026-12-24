@@ -34,15 +34,46 @@
     "mission": "Connecting academia with industry, our platform acts as a center for knowledge-sharing, collaboration, and innovation. We enable individuals to effectively integrate theoretical learning with real-world practice."
   },
   "navLinks": [
-    { "id": "home", "label": "Home", "path": "/" },
-    { "id": "events", "label": "Events", "path": "/events" },
-    { "id": "team", "label": "Our Team", "path": "/team" },
-    { "id": "about", "label": "About Us", "path": "/about" }
+    {
+      "id": "home",
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "id": "events",
+      "label": "Events",
+      "path": "/events"
+    },
+    {
+      "id": "team",
+      "label": "Our Team",
+      "path": "/team"
+    },
+    {
+      "id": "about",
+      "label": "About Us",
+      "path": "/about"
+    }
   ],
   "socialLinks": [
-    { "id": "email", "platform": "email", "label": "Email", "url": "mailto:syamsankar@nssce.ac.in" },
-    { "id": "instagram", "platform": "instagram", "label": "Instagram", "url": "https://www.instagram.com/acmnssce/" },
-    { "id": "linkedin", "platform": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/company/acm-nssce/" }
+    {
+      "id": "email",
+      "platform": "email",
+      "label": "Email",
+      "url": "mailto:syamsankar@nssce.ac.in"
+    },
+    {
+      "id": "instagram",
+      "platform": "instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/acmnssce/"
+    },
+    {
+      "id": "linkedin",
+      "platform": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/company/acm-nssce/"
+    }
   ],
   "benefits": [
     "Access exclusive workshops & seminars.",
@@ -183,13 +214,41 @@
     }
   ],
   "teamCategories": [
-    { "id": "faculty-advisor", "name": "Faculty Advisor", "layoutHint": "spotlight" },
-    { "id": "core-committee", "name": "Core Committee", "layoutHint": "grid" },
-    { "id": "tech-team", "name": "Tech Team", "layoutHint": "grid" },
-    { "id": "design-team", "name": "Design Team", "layoutHint": "grid" },
-    { "id": "membership-advisors", "name": "Membership Advisors", "layoutHint": "grid" },
-    { "id": "media-team", "name": "Media Team", "layoutHint": "grid" },
-    { "id": "content-team", "name": "Content Team", "layoutHint": "grid" }
+    {
+      "id": "faculty-advisor",
+      "name": "Faculty Advisor",
+      "layoutHint": "spotlight"
+    },
+    {
+      "id": "core-committee",
+      "name": "Core Committee",
+      "layoutHint": "grid"
+    },
+    {
+      "id": "tech-team",
+      "name": "Tech Team",
+      "layoutHint": "grid"
+    },
+    {
+      "id": "design-team",
+      "name": "Design Team",
+      "layoutHint": "grid"
+    },
+    {
+      "id": "membership-advisors",
+      "name": "Membership Advisors",
+      "layoutHint": "grid"
+    },
+    {
+      "id": "media-team",
+      "name": "Media Team",
+      "layoutHint": "grid"
+    },
+    {
+      "id": "content-team",
+      "name": "Content Team",
+      "layoutHint": "grid"
+    }
   ],
   "teamMembers": [
     {
@@ -439,6 +498,18 @@
       "socials": {
         "linkedin": "https://www.linkedin.com/in/alaina-sanoj-a4837b387",
         "github": "https://github.com/alainasanoj00-hue"
+      }
+    },
+    {
+      "id": "irfan-faris",
+      "name": "Irfan Faris",
+      "role": "Tech member",
+      "category": "Tech Team",
+      "featured": false,
+      "image": "https://ik.imagekit.io/acmnssce/acm/uploads/scaled_194925_q-AW6qraZp.jpg",
+      "socials": {
+        "linkedin": "https://www.linkedin.com/in/irfan-faris-f-159b04365",
+        "github": "https://github.com/irfanfarisf"
       }
     }
   ],
